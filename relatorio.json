@@ -1,0 +1,78 @@
+{
+  "gerado_em": "2026-07-31",
+  "arquivo_origem": "transacoes.csv",
+  "total_linhas_lidas": 27,
+  "total_transacoes_validas": 20,
+  "total_transacoes_invalidas": 7,
+  "periodo": {
+    "data_inicial": "2026-01-05",
+    "data_final": "2026-04-22",
+    "dias_analisados": 107
+  },
+  "totais_gerais": {
+    "total_credito": 51650.0,
+    "total_debito": 19361.85,
+    "saldo": 32288.15
+  },
+  "resumo_mensal": {
+    "2026-01": {
+      "quantidade": 6,
+      "total_credito": 20200.0,
+      "total_debito": 1470.4,
+      "saldo": 18729.6,
+      "media": 3611.73,
+      "maior_valor": 12500.0,
+      "menor_valor": 89.9
+    },
+    "2026-02": {
+      "quantidade": 5,
+      "total_credito": 18500.0,
+      "total_debito": 3070.75,
+      "saldo": 15429.25,
+      "media": 4314.15,
+      "maior_valor": 15000.0,
+      "menor_valor": 320.0
+    },
+    "2026-03": {
+      "quantidade": 5,
+      "total_credito": 8500.0,
+      "total_debito": 2380.3,
+      "saldo": 6119.7,
+      "media": 2176.06,
+      "maior_valor": 5000.0,
+      "menor_valor": 99.9
+    },
+    "2026-04": {
+      "quantidade": 4,
+      "total_credito": 4450.0,
+      "total_debito": 12440.4,
+      "saldo": -7990.4,
+      "media": 4222.6,
+      "maior_valor": 11800.0,
+      "menor_valor": 250.0
+    }
+  },
+  "transacoes_suspeitas": [
+    {
+      "id": 9,
+      "cliente_id": "CLI003",
+      "data": "2026-02-14",
+      "valor": 15000.0,
+      "descricao": "Transferência recebida"
+    },
+    {
+      "id": 6,
+      "cliente_id": "CLI004",
+      "data": "2026-01-28",
+      "valor": 12500.0,
+      "descricao": "Venda de veículo"
+    },
+    {
+      "id": 18,
+      "cliente_id": "CLI003",
+      "data": "2026-04-09",
+      "valor": 11800.0,
+      "descricao": "Compra de equipamentos"
+    }
+  ]
+}
